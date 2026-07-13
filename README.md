@@ -1,4 +1,4 @@
 # Python Projects
-My beginner Python projects and practice programs.
+My beginner Python projects to practice programs.
 ## Language
 Python 
